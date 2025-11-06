@@ -1,0 +1,51 @@
+# Core web framework
+fastapi
+uvicorn[standard]
+gunicorn
+python-multipart
+aiofiles
+
+# AI and ML libraries
+openai
+spacy
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+tiktoken
+sentence-transformers
+
+# PII detection and anonymization
+presidio-analyzer
+presidio-anonymizer
+
+# Database
+psycopg2-binary
+
+# Redis
+redis
+redis-om
+
+# HTTP and networking
+requests
+httpx
+
+# Slack integration
+slack-sdk
+
+# Environment and configuration
+python-dotenv
+
+# Google AI (for dochint)
+google-genai
+
+# Utilities
+numpy<2.0
+regex
+tqdm
+typesense
+
+# PDF and DOCX text extraction
+PyPDF2
+python-docx
+
+# Scheduling and CSV handling
+APScheduler
+pandas
