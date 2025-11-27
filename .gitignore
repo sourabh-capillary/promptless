@@ -5,6 +5,7 @@ frontend/dist
 
 
 backend/venv/
+backend/CapDoc/
 
 __pycache__/
 *.py[cod]
